@@ -1,1 +1,1 @@
-Welcome to the Processing_Applications wiki!
+Добро пожаловать на вики по "Обработке конкурсных заявок"!
